@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.df891580.css",
+    "main.js": "/static/js/main.a9917a3c.js",
+    "static/media/RCFiscal_Logo.png": "/static/media/RCFiscal_Logo.bf5e6cabc914f4a9981a.png",
+    "index.html": "/index.html",
+    "main.df891580.css.map": "/static/css/main.df891580.css.map",
+    "main.a9917a3c.js.map": "/static/js/main.a9917a3c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df891580.css",
+    "static/js/main.a9917a3c.js"
+  ]
+}
